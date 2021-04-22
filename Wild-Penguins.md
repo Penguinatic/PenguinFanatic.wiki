@@ -1,0 +1,1 @@
+Wild Penguins can be found strolling tundra biomes. They will occasionally drop feathers and eggs, which can be used in any crafting recipes that use feathers or eggs in vanilla.
