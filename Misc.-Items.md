@@ -1,0 +1,1 @@
+Raw squid can be obtained by killing a squid or fishing. It can be fed to penguins to breed them, or cooked and eaten by a player.
